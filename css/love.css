@@ -1,0 +1,49 @@
+
+        body {
+            background-color: #fffafc;
+            margin: 0;
+            overflow: hidden;
+        }
+
+        .container {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            height: 100vh;
+            text-align: center;
+        }
+
+        .body_left img {
+            width: 300px;
+            user-select: none;
+        }
+
+        .message {
+            max-width: 600px;
+            margin-left: 40px;
+            font-family: 'Dancing Script', cursive;
+            font-size: 2.2em;
+            line-height: 1.4em;
+            color: #ff7ea9; /* soft pink */
+            opacity: 0;
+            transform: translateY(20px);
+            animation: fadeInUp 10s ease forwards;
+        }
+
+        @keyframes fadeInUp {
+            0% {
+                opacity: 0;
+                transform: translateY(20px);
+            }
+            100% {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        .footer {
+            position: absolute;
+            bottom: 0;
+            width: 100%;
+        }
+    
